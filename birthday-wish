@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 350px;
+    }
+    h1 {
+      color: #ff4d6d;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #ff4d6d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h1 id="wish">Click the button ❤️</h1>
+  <button onclick="changeWish()">Next Surprise 🎁</button>
+</div>
+
+<script>
+  const wishes = [
+    "Happy Birthday ❤️🎂",
+    "You are the most special person in my life 💖",
+    "May your smile always stay this beautiful 😊",
+    "I’m lucky to have you 🥰",
+    "This day is special because YOU were born 💫",
+    "I love you ❤️ Happy Birthday!"
+  ];
+
+  let index = 0;
+
+  function changeWish() {
+    document.getElementById("wish").innerText = wishes[index];
+    index = (index + 1) % wishes.length;
+  }
+</script>
+
+</body>
+</html>
